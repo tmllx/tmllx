@@ -170,10 +170,6 @@ h2 {
 }
 .entry-meta { color: var(--muted); font-size: 0.92rem; white-space: nowrap; }
 .entry p { margin-top: 8px; color: var(--muted); max-width: 46em; }
-.role-name { margin-top: 4px; color: var(--muted); }
-.entry-head .role-name { margin-top: 0; }
-.stint { margin-top: 16px; }
-.stint + .stint { margin-top: 22px; }
 a.entry .entry-head:not(:has(.entry-meta)) h3::after {
   content: " \2192";
   display: inline-block;
