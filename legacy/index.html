@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thomas Mailloux</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-371E6SR2K8"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-371E6SR2K8');
+  </script>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="index.html">TM</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+
+    <!-- Hero -->
+    <header style="margin-bottom:48px;">
+      <h1 class="name">Thomas Mailloux</h1>
+      <p class="tagline">I help enterprises get real operating value out of AI. Not just AI pilots.</p>
+      <a class="resume-link" href="new/">Preview the new site</a>
+    </header>
+
+    <hr>
+
+    <!-- Bio -->
+    <div id="about"></div>
+    <section>
+      <p class="section-label">About</p>
+      <div style="display:flex; align-items:flex-start; gap:0; margin-bottom:20px;">
+        <img src="../tom.jpg" alt="Thomas Mailloux" style="width:120px; height:120px; border-radius:10px; object-fit:cover; object-position:center top; box-shadow:0 2px 12px rgba(0,0,0,0.10); flex-shrink:0;">
+        <div style="width:1px; background:var(--border); align-self:stretch; margin:0 20px;"></div>
+        <div class="contact-grid" style="padding-top:2px;">
+          <div class="contact-row">
+            <svg class="contact-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2,4 12,13 22,4"/></svg>
+            <a href="mailto:tmailloux@gmail.com">tmailloux@gmail.com</a>
+          </div>
+          <div class="contact-row">
+            <svg class="contact-icon" width="18" height="18" viewBox="0 0 24 24" fill="#1a1a1a" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            <a href="https://www.linkedin.com/in/thomasmailloux/" target="_blank" rel="noopener">linkedin.com/in/thomasmailloux</a>
+          </div>
+        </div>
+      </div>
+      <p class="bio">My work spans AI strategy and commercial execution, translating AI capabilities into measurable business outcomes and building the operating model to sustain them. More recently, my focus has shifted to the commercial mechanics of retention and expansion, designing the sales processes, incentive structures, and account management systems that turn AI solutions into durable revenue.</p>
+      <p class="bio" style="margin-top:16px;">I live on the North Shore of Massachusetts with my wife and 2 daughters. Outside work I cook, make furniture, and ride gravel. I'm also designing a house in rural Vermont, where I grew up — part workshop, part home base for being outdoors.</p>
+    </section>
+
+    <hr>
+
+    <!-- Apps -->
+    <div id="projects"></div>
+    <section>
+      <p class="section-label">Apps</p>
+      <div class="card-grid">
+
+        <a class="card-v2" href="https://renewed-tan.vercel.app" target="_blank" rel="noopener">
+          <h3>Meeting Agent</h3>
+          <p>Automates call prep, follow-up drafting, and deal risk flagging, so account managers can spend more time on actual accounts.</p>
+          <div class="card-footer">
+            <div class="card-logos">
+              <img src="https://www.google.com/s2/favicons?domain=gong.io&sz=64" alt="Gong" onerror="this.style.display='none'">
+              <img src="https://cdn.simpleicons.org/zoom" alt="Zoom" onerror="this.style.display='none'">
+              <img src="https://cdn.simpleicons.org/salesforce" alt="Salesforce" onerror="this.style.display='none'">
+              <img src="https://cdn.simpleicons.org/slack" alt="Slack" onerror="this.style.display='none'">
+            </div>
+            <span class="card-tag">Agent</span>
+          </div>
+        </a>
+
+        <a class="card-v2" href="../portfolio-risk-analyzer.html">
+          <h3>SPY/DIA Pattern Trader</h3>
+          <p>A live simulation of a multi-stage technical trading pattern — watches SPY and DIA in real time and fires buy/sell alerts when a four-stage reversal setup completes, with a trade ledger, analytics, and backtesting.</p>
+          <div class="card-footer">
+            <div class="card-logos">
+              <img src="https://www.google.com/s2/favicons?domain=polygon.io&sz=64" alt="Polygon.io" onerror="this.style.display='none'">
+            </div>
+            <span class="card-tag">Tool</span>
+          </div>
+        </a>
+
+        <a class="card-v2" href="../roi-calculator.html">
+          <h3>AccountIQ</h3>
+          <p>A unified account workspace that pulls Salesforce, Amplitude, and Kaia into one filterable view — renewal risk, usage trends, and stakeholder history for every account.</p>
+          <div class="card-footer">
+            <div class="card-logos">
+              <img src="https://cdn.simpleicons.org/salesforce" alt="Salesforce" onerror="this.style.display='none'">
+              <img src="https://cdn.simpleicons.org/amplitude" alt="Amplitude" onerror="this.style.display='none'">
+            </div>
+            <span class="card-tag">Tool</span>
+          </div>
+        </a>
+
+        <a class="card-v2" href="../renewal-health-score.html">
+          <h3>Renewal Risk System</h3>
+          <p>A scoring system that gives distributed renewal teams a shared language for risk and early remediation.</p>
+          <div class="card-footer">
+            <div class="card-logos">
+              <img src="https://cdn.simpleicons.org/salesforce" alt="Salesforce" onerror="this.style.display='none'">
+              <img src="https://cdn.simpleicons.org/clari" alt="Clari" onerror="this.style.display='none'">
+            </div>
+            <span class="card-tag">Tool</span>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <hr>
+
+    <!-- Case Studies -->
+    <section>
+      <p class="section-label">Case Studies</p>
+      <div class="card-grid">
+
+        <a class="card-v2" href="cs-fraud-detection.html">
+          <p class="cs-meta">Financial Services</p>
+          <h3>Fraud Detection Platform</h3>
+          <p>Originated, closed, and delivered a $6M TCV AI services engagement — building a predictive fraud detection platform that protects billions of annual transactions for a top payments processor.</p>
+          <div class="cs-stat">$6M</div>
+          <div class="cs-stat-label">TCV originated &amp; delivered</div>
+          <div class="card-footer">
+            <span class="card-arrow">→</span>
+          </div>
+        </a>
+
+        <a class="card-v2" href="cs-bcg-partnership.html">
+          <p class="cs-meta">DataRobot · Partnership</p>
+          <h3>BCG Joint Solution Motion</h3>
+          <p>Built the DataRobot–BCG partnership from scratch — engagement model, delivery playbook, and early client pipeline.</p>
+          <div class="cs-stat">$2M+</div>
+          <div class="cs-stat-label">pipeline generated</div>
+          <div class="card-footer">
+            <span class="card-arrow">→</span>
+          </div>
+        </a>
+
+<a class="card-v2" href="cs-enterprise-impact.html">
+          <p class="cs-meta">DataRobot · Customer AI Transformation</p>
+          <h3>$100M+ Annual Business Impact</h3>
+          <p>Drove AI transformation across a $20M+ enterprise portfolio, connecting platform capability to measurable business outcomes across financial services, healthcare, CPG, and TMT.</p>
+          <div class="cs-stat">$100M+</div>
+          <div class="cs-stat-label">validated annual impact</div>
+          <div class="card-footer">
+            <span class="card-arrow">→</span>
+          </div>
+        </a>
+
+<a class="card-v2" href="cs-media-mix.html">
+          <p class="cs-meta">Pecan AI · Marketing Analytics</p>
+          <h3>$85M Media Reallocation</h3>
+          <p>Delivered a Marketing Mix Modeling engagement for a top 3 U.S. auto insurer, quantifying channel-level ROAS across a $1B media portfolio and identifying major reallocation opportunities.</p>
+          <div class="cs-stat">$85M</div>
+          <div class="cs-stat-label">media spend reallocated</div>
+          <div class="card-footer">
+            <span class="card-arrow">→</span>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <hr>
+
+    <!-- Experience -->
+    <div id="experience"></div>
+    <section>
+      <p class="section-label">Experience</p>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-date">Mar 2024 – Present</div>
+          <div class="timeline-body">
+            <div class="role-stack">
+              <div class="role-current">
+                <h4>Senior Director, Global Renewals Strategy &amp; Commercial Operations</h4>
+                <span class="promoted-badge">↑ Promoted</span>
+              </div>
+              <p class="role-prior">Senior Director, Strategic Accounts – AMER</p>
+            </div>
+            <p class="company">DataRobot — Boston, MA</p>
+            <p>Leading global retention strategy and operating model transformation across a $130M portfolio of 200+ accounts during the platform transition to agentic and consumption-aligned AI offerings. Previously led enterprise AI transformation across a $20M+ strategic portfolio spanning financial services, healthcare, CPG, and TMT — delivering $100M+ in annual business impact and $2M+ in GenAI pipeline.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">Jan 2022 – Feb 2024</div>
+          <div class="timeline-body">
+            <div class="role-stack">
+              <div class="role-current">
+                <h4>Head of Customer Success, Key Accounts</h4>
+                <span class="promoted-badge">↑ Promoted</span>
+              </div>
+              <p class="role-prior">Strategic Accounts Director</p>
+            </div>
+            <p class="company">Pecan AI — Boston, MA</p>
+            <p>Led enterprise customer adoption strategy and co-developed vertical GTM motions for a predictive analytics platform. Co-engineered Supply Chain GTM strategy driving 250% YoY revenue growth.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">Jul 2019 – Jan 2022</div>
+          <div class="timeline-body">
+            <div class="role-stack">
+              <div class="role-current">
+                <h4>AI Success Director</h4>
+                <span class="promoted-badge">↑ Promoted</span>
+              </div>
+              <p class="role-prior">AI Success Manager</p>
+            </div>
+            <p class="company">DataRobot — Boston, MA</p>
+            <p>Managed $10M ARR strategic portfolio with 125% Net Dollar Retention and zero churn in FY21. Built the BCG–DataRobot partnership and designed a 400-person enablement program improving modeling efficiency by 40%.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">May 2018 – Jul 2019</div>
+          <div class="timeline-body">
+            <div class="role-stack">
+              <div class="role-current">
+                <h4>Business Development Manager</h4>
+                <span class="promoted-badge">↑ Promoted</span>
+              </div>
+              <p class="role-prior">Engagement Manager</p>
+            </div>
+            <p class="company">Soroco — Boston, MA</p>
+            <p>Originated, closed, and delivered a $6M AI services engagement with a top payments processor, leading a 10-person delivery team. Originated and closed a separate $650K consulting engagement with a Fortune 100 technology client.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">Jul 2016 – May 2018</div>
+          <div class="timeline-body">
+            <div class="role-stack">
+              <div class="role-current">
+                <h4>Senior Business Analyst</h4>
+                <span class="promoted-badge">↑ Promoted</span>
+              </div>
+              <p class="role-prior">Business Analyst</p>
+            </div>
+            <p class="company">Boston Consulting Group — Boston, MA</p>
+            <p>Supported enterprise transformation projects at large global companies, working across analytics, process redesign, and change management.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">May 2012 – Jun 2016</div>
+          <div class="timeline-body">
+            <h4>Systems Analyst II</h4>
+            <p class="company">Beth Israel Deaconess Hospital — Milton, MA</p>
+            <p>Delivered analytics-driven clinical and operational modernization across a hospital network, including EHR integration, regulatory reporting dashboards, and an early-detection sepsis algorithm.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">Feb 2010 – Apr 2012</div>
+          <div class="timeline-body">
+            <h4>Implementation Specialist</h4>
+            <p class="company">Meditech — Canton, MA</p>
+            <p>Coordinated nine multi-million-dollar hospital EHR deployments across complex clinical environments.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <hr>
+
+    <!-- Skills -->
+    <section>
+      <p class="section-label">Skills</p>
+      <div class="skills-grid">
+        <div class="skill-block">
+          <h4>AI value creation</h4>
+          <p>AI strategy, adoption scaling, use-case prioritization, ROI modeling, workflow transformation.</p>
+        </div>
+        <div class="skill-block">
+          <h4>Commercial leadership</h4>
+          <p>Origination and closing, expansion and renewal strategy, deal structuring, retention systems, consumption transition playbooks.</p>
+        </div>
+        <div class="skill-block">
+          <h4>Analytics &amp; technology</h4>
+          <p>Hands-on builder across the commercial stack — internal agents, risk dashboards, forecasting tools, and AI workflows. Comfortable going from business problem to working prototype.</p>
+        </div>
+        <div class="skill-block">
+          <h4>GTM &amp; Partnerships</h4>
+          <p>Sales play design, offer packaging, and retention and expansion playbooks built on customer usage and engagement data. Built and operationalized a joint GTM motion with BCG from scratch.</p>
+        </div>
+        <div class="skill-block">
+          <h4>People leadership</h4>
+          <p>Player-coach approach to building commercial teams — focused on professional growth, accountability, and doing the work. Experience leading distributed CSM and strategic account organizations.</p>
+        </div>
+        <div class="skill-block">
+          <h4>Executive communication</h4>
+          <p>Experienced presenting to C-suite and board-level audiences — translating AI complexity into clear investment narratives and driving alignment across executive stakeholder groups.</p>
+        </div>
+      </div>
+    </section>
+
+    <hr>
+
+    <!-- Education -->
+    <section>
+      <p class="section-label">Education</p>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-date">Boston University</div>
+          <div class="timeline-body">
+            <h4>B.A. Economics &amp; Philosophy</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr>
+
+    <!-- Let's Connect -->
+    <section>
+      <p class="section-label">Let's Connect</p>
+      <div class="contact-grid">
+        <div class="contact-row">
+          <svg class="contact-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2,4 12,13 22,4"/></svg>
+          <a href="mailto:tmailloux@gmail.com">tmailloux@gmail.com</a>
+        </div>
+        <div class="contact-row">
+          <svg class="contact-icon" width="18" height="18" viewBox="0 0 24 24" fill="#1a1a1a" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          <a href="https://www.linkedin.com/in/thomasmailloux/" target="_blank" rel="noopener">linkedin.com/in/thomasmailloux</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>&copy; 2026 Thomas Mailloux</footer>
+  </div>
+
+</body>
+</html>
